@@ -144,7 +144,3 @@ The original use case was competitive review mining for a new iOS app I'm buildi
 ## License
 
 MIT. See [LICENSE](./LICENSE).
-
-## Built by
-
-Aivars Meijers — [@aivars on GitHub](https://github.com/aivars). Indie iOS dev, 22 apps shipped, currently in a 60-day Dev Battle racing two friends to first revenue with a new product.
